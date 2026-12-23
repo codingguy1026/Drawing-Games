@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test games/baduk-park/*.test.js && node scripts/sync-baduk.mjs --check",
+    "test": "node --test games/baduk-park/*.test.js games/chess-park/*.test.mjs && node scripts/sync-baduk.mjs --check",
     "baduk:sync": "node scripts/sync-baduk.mjs",
     "prebuild": "node scripts/sync-baduk.mjs --check",
     "dev": "next dev -H 0.0.0.0",
