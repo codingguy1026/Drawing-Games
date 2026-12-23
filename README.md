@@ -18,12 +18,12 @@ Open http://localhost:3000 (or port 3000's forwarded preview in GitHub Codespace
 The first redesign pass adds a richer, responsive homepage and navigation inspired by Drawing Verse's glass surfaces, but with its own arcade identity. It uses the existing official DG logo and CSS-built lobby illustration.
 
 Routes:
-- `/`: redesigned home with featured *planned* game concepts, room/play previews, and a roadmap.
+- `/`: redesigned home with featured playable local games and planned concepts, room/play previews, and a roadmap.
 - `/games`: expandable game catalog sourced from `lib/catalog.js`.
 - `/room`: waiting-room UI **preview**.
 - `/play`: play-stage UI **preview**.
 
-**Important:** Baduk Park supports local shared-device play with the rule scope below. Other games, live rooms, real-time multiplayer, voice channels and game chat remain previews or plans. The account interface exists separately; do not mistake it for game session support. The old wireframes remain in `wireframes/`.
+**Important:** Baduk Park and Chess Park support local shared-device play with the rule scope below. Other games, live rooms, real-time multiplayer, voice channels and game chat remain previews or plans. The account interface exists separately; do not mistake it for game session support. The old wireframes remain in `wireframes/`.
 
 The redesign's scoped styles are in `app/playground.css`, added after the existing global styles so the room and play previews continue using their earlier structures.
 
@@ -112,6 +112,14 @@ References checked for this implementation:
 [Japanese 1989 rules](https://www.nihonkiin.or.jp/match/kiyaku/zenbun.html),
 [Chinese 2002 rules, Guo Juan translation](https://weiqi.org.sg/wp-content/uploads/2025/09/The-Chinese-Rules-of-Weiqi.pdf).
 These references do not imply complete conformance with every competition rule.
+
+## ♞ 체스공원 (Chess Park)
+
+Open `/games/chess-park` for a local two-player practice game. The independent engine supports legal movement, check, checkmate, castling, en passant, promotion, stalemate, common insufficient-material positions, fivefold repetition and the 75-move rule. Players can claim draws from an existing threefold repetition or 50-move position, agree to draws, resign, and undo for practice. The move list uses descriptive coordinate notation, not strict SAN.
+
+No online play, clocks, AI, persistent game records, rating, or anti-cheat yet. Draw claims based on a proposed next move and rare dead positions outside the common material checks are not adjudicated. Reloading resets the game.
+
+Run `node --test games/chess-park/*.test.mjs` for engine tests (also included in `npm test`).
 
 ## Branding
 
