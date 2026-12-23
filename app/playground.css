@@ -227,3 +227,5 @@ body {
   .pg-button, .pg-experience-card { transition: none; }
   .pg-button:hover, .pg-experience-card:hover { transform: none; }
 }
+
+.game-art.art-chess { background: radial-gradient(circle at 52% 42%, #628575, #294b43 52%, #142b2b); }
