@@ -64,14 +64,14 @@ export default function HomePage() {
         <span className="pg-hero-grid" aria-hidden="true" />
       </section>
 
-      <PreviewNotice>Project PLAYGROUND는 디자인 개편 중입니다. 게임 플레이, 실시간 방, 음성 채팅은 아직 제공되지 않으며 아래 화면은 미리보기입니다.</PreviewNotice>
+      <PreviewNotice>Project PLAYGROUND는 디자인 개편 중입니다. 바둑공원과 체스공원에서 로컬 대국을 즐길 수 있어요. 실시간 방과 음성 채팅은 아직 미리보기입니다.</PreviewNotice>
 
       <section className="pg-feature-section section-block" id="games" aria-labelledby="pg-games-title">
         <div className="section-heading">
           <div>
             <p className="section-kicker">EXPLORE THE ARCADE</p>
             <h2 id="pg-games-title">어떤 게임부터 해볼까?</h2>
-            <p className="section-description">준비 중인 게임들을 먼저 만나보세요.</p>
+            <p className="section-description">로컬 대국과 준비 중인 게임을 만나보세요.</p>
           </div>
           <Link href="/games" className="pg-text-link">게임 전체 보기 <span aria-hidden="true">↗</span></Link>
         </div>
